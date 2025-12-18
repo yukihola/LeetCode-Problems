@@ -146,4 +146,21 @@ public class Solution {
 
         return maxArea;
     }
+
+    public static int returnAdjCharsIdx(String s) {
+        if (s.length() < 2) {
+            return -1;
+        }
+
+        int index = 0;
+        while (index < s.length() - 1) {
+            if (s. charAt(index) == s.charAt(index + 1)) {
+                return index;
+            } else {
+                index ++;
+            }
+        }
+
+        return -1;
+    }
 }
